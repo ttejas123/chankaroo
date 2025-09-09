@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "fileId": "198ce82d2ad791886f16f32d967f389500ddcba6fe55c3859caee16838fc6afd",
+  "fileName": "input.mp4",
+  "uncompressedSize": 17880183,
+  "compressedSize": 17736124,
+  "codec": "gzip",
+  "chunkSize": 1048576,
+  "totalChunks": 17,
+  "chunks": [
+    {
+      "index": 0,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.0.chunk",
+      "sha256": "6b93a71e28d932fa25970d1696bc2fefd8505379900ce54a082a79ca1366e9a3"
+    },
+    {
+      "index": 1,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.1.chunk",
+      "sha256": "e8e7ca6f169cfbf5a958de47a34189da9a024eec8609bd32414774eacbf20413"
+    },
+    {
+      "index": 2,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.2.chunk",
+      "sha256": "ba3e3a4a20f491d84628645447a2f3311d0a14e3026268ee41e76b97843c5890"
+    },
+    {
+      "index": 3,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.3.chunk",
+      "sha256": "db6006e4ab4ae00d07d601a237473559722c08d9c57223bdaab177f03d8b9deb"
+    },
+    {
+      "index": 4,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.4.chunk",
+      "sha256": "7363477019b83b188fc10bf622238e872ab54e4166d5f26d044da7c4ebe4e6e2"
+    },
+    {
+      "index": 5,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.5.chunk",
+      "sha256": "0257a9a35c353f5be7607c5803dd2009dd61c649a77afd2acefb6aaa249f8ac7"
+    },
+    {
+      "index": 6,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.6.chunk",
+      "sha256": "a2b31470ecbfc419be58fbbdf9dd4aff7132762f8a2b12ad545a2bb59ac287f8"
+    },
+    {
+      "index": 7,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.7.chunk",
+      "sha256": "ab8fd52723fc2f24c30f9f8f6d7122bb462d9d5459781723779f9dabbaf7e5c0"
+    },
+    {
+      "index": 8,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.8.chunk",
+      "sha256": "869ecdb08eefcac909e7a86435891ead8bf1db7b9730a0e534396f76df2c98ba"
+    },
+    {
+      "index": 9,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.9.chunk",
+      "sha256": "78850515f340ead69f5377e5827777797df183a1f883e0b4cc4f584147cbba99"
+    },
+    {
+      "index": 10,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.10.chunk",
+      "sha256": "93ae7b91125ada4d3b747f372f71ff53fcc335d958e591159bb6d98c6b18af28"
+    },
+    {
+      "index": 11,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.11.chunk",
+      "sha256": "c526d3d29ec90b690246b5a3235157d2a1960bacdbee45f1693e8ead3202a82a"
+    },
+    {
+      "index": 12,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.12.chunk",
+      "sha256": "84f55502394ef6a0190015b2fac0a125880ea1678a43319c94f8ee12b5f5bfd0"
+    },
+    {
+      "index": 13,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.13.chunk",
+      "sha256": "c89d77b28fd68c6606f1db4fbebf96ede12e7c3db0ea84b4cea9d68acd8f6422"
+    },
+    {
+      "index": 14,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.14.chunk",
+      "sha256": "a055368b53b491cfb0ee853eb7470bbc33f2bf2f7a90de4db6746bc972a1dd78"
+    },
+    {
+      "index": 15,
+      "size": 1048576,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.15.chunk",
+      "sha256": "822d97d89cf9e8e5dd076637ae416572b4ea77679808a56a6b101ca2e2c64a29"
+    },
+    {
+      "index": 16,
+      "size": 958908,
+      "url": "/Users/tejasthakare/WebstormProjects/chunkaroo/src/resources/chunk_store_final/filed-example.16.chunk",
+      "sha256": "882d3ed945acc4272b6b8851adfff8be7ad8f03f2654cc69f98884676608d1ad"
+    }
+  ],
+  "createdAt": "2025-09-07T18:14:17.281Z"
+}

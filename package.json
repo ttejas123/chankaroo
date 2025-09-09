@@ -1,0 +1,39 @@
+{
+  "name": "chunkaroo",
+  "version": "1.0.0",
+  "description": "Tree-like file/folder finder CLI with line counts.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "chunkaroo": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "ts-node-dev --transpile-only --project tsconfig.json --watch src -r tsconfig-paths/register src/index.ts",
+    "example:dev": "ts-node-dev --transpile-only --project tsconfig.json --watch src -r tsconfig-paths/register src/examples/compress-chunk-and-manifest.ts",
+    "example": "ts-node -r tsconfig-paths/register src/examples/compress-chunk-and-manifest.ts",
+    "test:mocha": "mocha -r ts-node/register -r tsconfig-paths/register \"test/**/*.test.ts\" --exit"
+  },
+  "keywords": [
+    "folder",
+    "files",
+    "finder",
+    "cli",
+    "tree",
+    "lines"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "tsc-alias": "^1.8.16",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.2",
+    "vitest": "^2.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  }
+}
